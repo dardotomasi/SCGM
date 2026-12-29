@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific Zenodo record for the release used."
+title: "A reproducible low-dimensional architecture of human white-matter connectivity"
+type: software
+authors:
+  - family-names: Tomasi
+    given-names: Dardo
